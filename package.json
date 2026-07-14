@@ -1,0 +1,10 @@
+{
+  "name": "ai-virtual-tryon",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node dev.js",
+    "backend": "cd backend && venv\\Scripts\\python.exe manage.py runserver",
+    "frontend": "cd frontend && npm run dev"
+  }
+}
